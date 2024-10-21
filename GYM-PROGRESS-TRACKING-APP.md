@@ -51,3 +51,5 @@ Admin aplikacije:
 * Kreiranje predefiniranih planova treninga: Admin može dodavati unaprijed definirane planove koje korisnici mogu koristiti kao osnovu za svoje treninge. 
 
 * Moderacija sadržaja: Upravljanje sadržajem aplikacije, poput odobravanja ili odbijanja prijedloga za nove vježbe. 
+
+DODAt nefunkcionalne zahtjeve i tehnologoijej.

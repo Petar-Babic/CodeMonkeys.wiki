@@ -5,15 +5,6 @@ Korisnicima bi bio omogućen upload slike barkoda i pomoću vanjskog servisa doh
 
 Postojale bi tri razine korisnika (za svaku je potrebna registracija i autorizacija putem OAuth 2.0 standarda): **obični korisnik**, **privatni trener** i **administrator**.  
 
-## Obični korisnik
-Obični korisnik bi mogao sam sebi napraviti plan treninga ili izabrati jedan od postojećih (postojeće dodaje administrator), te ih unjeti u kalendar ili dobivati tjedne planove treninga/prehrane od privatnog trenera. Tijekom treninga korisnik će unositi bitne stvari oko treninga kako bi kasnije mogao pratiti progressive overload-a. Korisnici će moći unositi dnevne obroke i pratiti unos kalorija, makronutrijenata,... I konačno bi radili analizu unesenih podataka, prikazivali postignuti napredak te najbitnije korisniku omogućili bolji napredak u budućnosti. Pod analizom unesenih podataka mislimo napraviti ekstrapolaciju unesenih podataka i na temelju toga predvidjeti korisnikov napredak (Tipa predvidjeti ako korisnik nastavi ovakvim tempom ići u teretanu za koliko tjedana će biti na kojoj kilaži).
-
-## Privatni trener
-Privatni trener će svakom svojem  klijentu moći napraviti detaljan plan treninga, te nakon svakog odrađenog treninga, trener dobiva kratki sažetak koje vježbe je, a koje nije mogao klijent napraviti, kao i njegove dojmove o vježbi. Trener će također slagati planove prehrane za svaki dan klijentu te onda klijent po tome jede uz uvijek moguce modifikacije od klijenta koje trener vidi na kraju dana uz sažetak je li klijent pratio sve njegove naputke. I naposlijetku će trener imati uvid u klijentove podatke i vidjeti njegov napredak kako bi mogao korigirati planove.
-
-## Administrator
-Administratori mogu dodavati nove vježbe ili odobravati prijedloge korisnika za dodavanje vježbi koje još nisu u bazi podataka (korisnik uvijek ima opciju dodavanja vježbe u svoj dio aplikacije te administrator ima opciju njegovu dodanu vježbu dodati svim korisnicima). Kao i dodavati unaprijed definirane planove koje korisnici mogu koristiti kao osnovu za svoje treninge. I oni će još biti zaduženi za moderiranje sadržaja u aplikaciji.
-
 
 ## Funkcionalnosti po tipu korisnika: 
 

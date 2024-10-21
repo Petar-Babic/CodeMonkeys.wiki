@@ -25,7 +25,7 @@ Obični korisnik:
 
 * Praćenje napretka (progressive overload): Korisnik može pregledavati svoj napredak po tjednima te dobiti uvid u povećanje težina kroz vrijeme na svakoj zasebnoj vježbi.  
 
-* Tutorijali za vježbe: Vježbe dolaze sa detaljnim opisom izvođenja.
+* Tutorijali za vježbe: Vježbe dolaze sa detaljnim opisom izvođenja. 
 
 * Praćenje treninga uživo: Za vrijeme treninga, korisnik može unositi rezultate (količina podignute težine, broj ponavljanja, RPE), uz opciju pokretanja timera za odmor između serija. 
 
@@ -37,7 +37,8 @@ Obični korisnik:
 
 * Klijent ima opciju angažiranja privatnog trenera
 * Ukoliko je u suradnji sa privatnim trenerom-om ostavljanja recenzije o njemu
-* Za vrijeme suradnje sa privatnim trenerom klijent ostavlja dojme o treningu koji mu je zadao trener, ima pristup kroz kalendar unaprijed definiranim obrocima zadanih od trenera, ostavljanja ključnih informacija o provedenom danu ( kako se osjecao tokom dana, da li je kvalitetno spavao,...)
+* Za vrijeme suradnje sa privatnim trenerom klijent ostavlja dojme o treningu koji mu je zadao trener, ima pristup kroz kalendar unaprijed definiranim obrocima zadanih od trenera, ostavljanja ključnih informacija o provedenom danu ( kako se osjecao tokom dana, da li je kvalitetno spavao, da li je zadovoljan s prehranom, da li mu je hrana ukusna)
+*Ostavljanje recenzije o treningu svom treneru. Klijent nakon odrađenog treninga ima mogućnost ostaviti poruku svom treneru
 
 Privatni trener: 
 
@@ -49,7 +50,7 @@ Privatni trener:
 
 * Uređivanje ciljeva klijenta: Trener može postaviti ciljeve za svoje klijente (npr. smanjenje težine, povećanje mišićne mase) i prilagođavati planove kako bi im pomogao da ih ostvare. 
 
-* Summary od klijenata Trener nakon svakog klijentovog odradenog treninga dobije summary o treningu.Na kraju svakog dana klijent ima opciju napisati privatnom treneru kako je spavao, kako se osjecao u toku dana, ... Trener dobiva takoder summary kako je jeo klijent. 
+* Summary od klijenata Trener nakon svakog klijentovog odradenog treninga dobije summary o treningu.Na kraju svakog dana klijent ima opciju napisati privatnom treneru kako je spavao, kako se osjecao u toku dana, ... Trener dobiva takoder summary kako je jeo klijent te da li on voli tu hranu itd.
 * Promoviranje sebe putem aplikacije
 
 Admin aplikacije: 

@@ -15,7 +15,7 @@ Privatni trener će svakom svojem  klijentu moći napraviti detaljan plan trenin
 Administratori mogu dodavati nove vježbe ili odobravati prijedloge korisnika za dodavanje vježbi koje još nisu u bazi podataka (korisnik uvijek ima opciju dodavanja vježbe u svoj dio aplikacije te administrator ima opciju njegovu dodanu vježbu dodati svim korisnicima). Kao i dodavati unaprijed definirane planove koje korisnici mogu koristiti kao osnovu za svoje treninge. I oni će još biti zaduženi za moderiranje sadržaja u aplikaciji.
 
 
-Funkcionalnosti po tipu korisnika: 
+## Funkcionalnosti po tipu korisnika: 
 
 Obični korisnik: 
 

@@ -19,23 +19,25 @@ Administratori mogu dodavati nove vježbe ili odobravati prijedloge korisnika za
 
 Obični korisnik: 
 
+* Pri prijavi u aplikaciju korisnik unosi svoje trenutne osobine (kilaža, visina, ...) te svoje ciljeve.
+
 * Postavljanje trening plana: Kreiranje plana treninga s brojem serija, ponavljanjima i RPE (Rate of Perceived Exertion) brojem za svaku vježbu. 
 
 * Praćenje napretka (progressive overload): Korisnik može pregledavati svoj napredak po tjednima te dobiti uvid u povećanje težina kroz vrijeme na svakoj zasebnoj vježbi.  
 
-* Tutorijali za vježbe: Svaka vježba dolazi s GIF tutorijalom koji prikazuje pravilno izvođenje vježbe. 
+* Tutorijali za vježbe: Vježbe dolaze sa detaljnim opisom izvođenja.
 
 * Praćenje treninga uživo: Za vrijeme treninga, korisnik može unositi rezultate (količina podignute težine, broj ponavljanja, RPE), uz opciju pokretanja timera za odmor između serija. 
 
 * Praćenje kalorija i makronutrijenata: Korisnik može unositi dnevne obroke i pratiti unos kalorija i makronutrijenata (Slično aplikaciji MyFitnessPal). 
 
-* Postavke korisničkog računa: Uređivanje osobnih podataka (npr. težina, visina) i praćenje statistike o napretku. 
+* Postavke korisničkog računa: Uređivanje osobnih podataka (npr. težina, visina) i praćenje statistike o napretku u odnosu na zadane ciljeve u početku.
 
 * Analitika osobnog napretka: Detaljni grafovi i statistike o napretku korisnika (smanjenje/kilaže ovisno o cilju, progressive overload, ...) 
 
-Opcija angažiranja privatnog trenera 
-
- 
+* Klijent ima opciju angažiranja privatnog trenera
+* Ukoliko je u suradnji sa privatnim trenerom-om ostavljanja recenzije o njemu
+* Za vrijeme suradnje sa privatnim trenerom klijent ostavlja dojme o treningu koji mu je zadao trener, ima pristup kroz kalendar unaprijed definiranim obrocima zadanih od trenera, ostavljanja ključnih informacija o provedenom danu ( kako se osjecao tokom dana, da li je kvalitetno spavao,...)
 
 Privatni trener: 
 
@@ -48,6 +50,7 @@ Privatni trener:
 * Uređivanje ciljeva klijenta: Trener može postaviti ciljeve za svoje klijente (npr. smanjenje težine, povećanje mišićne mase) i prilagođavati planove kako bi im pomogao da ih ostvare. 
 
 * Summary od klijenata Trener nakon svakog klijentovog odradenog treninga dobije summary o treningu.Na kraju svakog dana klijent ima opciju napisati privatnom treneru kako je spavao, kako se osjecao u toku dana, ... Trener dobiva takoder summary kako je jeo klijent. 
+* Promoviranje sebe putem aplikacije
 
 Admin aplikacije: 
 

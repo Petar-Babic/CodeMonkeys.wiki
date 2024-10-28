@@ -52,7 +52,7 @@ Admin aplikacije:
 
 * Moderacija sadržaja: Upravljanje sadržajem aplikacije, poput odobravanja ili odbijanja prijedloga za nove vježbe. 
 
-### Nefunkcionalni zahtjevi:
+##Nefunkcionalni zahtjevi:
 * Performanse - vrijeme odziva na upite unutar aplikacije
 * Dostupnost - Deploy aplikacije s updejtovima (CI/CD , Github Actions)
 * Enkripcija podataka -(HTTPS, SSL/TLS) 
@@ -72,7 +72,7 @@ Admin aplikacije:
 
 DODAt nefunkcionalne zahtjeve i tehnologoijej.
 
-# Tehnologije u Backend
+##Tehnologije u Backend
 * JavaSpring 
 * Ebean ORM
 * Spring Security

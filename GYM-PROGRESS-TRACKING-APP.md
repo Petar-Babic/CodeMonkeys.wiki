@@ -89,5 +89,5 @@ Ovo su najbitnije tehonolgoije koje ce se koristit. Naravno da ovdje nisu navede
 * Amazon S3
 * VPS
 * Github Actions
-* POstgreSQL
+* PostgreSQL
 * Git

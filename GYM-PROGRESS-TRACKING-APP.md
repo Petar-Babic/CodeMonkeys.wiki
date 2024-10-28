@@ -71,6 +71,7 @@ Admin aplikacije:
 
 
 # Tehnologije
+Ovo su najbitnije tehonolgoije koje ce se koristit. Naravno da ovdje nisu navedene sve nego samo one kljucne.
 
 ## Frontend
 * NextJS

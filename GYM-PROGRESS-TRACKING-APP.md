@@ -57,4 +57,4 @@ DODAt nefunkcionalne zahtjeve i tehnologoijej.
 # Tehnologije u Backend
 * JavaSpring 
 * Ebean ORM
-* 
+* Spring Security

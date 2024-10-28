@@ -54,8 +54,7 @@ Admin aplikacije:
 
 DODAt nefunkcionalne zahtjeve i tehnologoijej.
 
-# Tehnologije
-## Backend
+# Tehnologije u Backend
 * JavaSpring 
 * Ebean ORM
 * 

@@ -52,6 +52,24 @@ Admin aplikacije:
 
 * Moderacija sadržaja: Upravljanje sadržajem aplikacije, poput odobravanja ili odbijanja prijedloga za nove vježbe. 
 
+### Nefunkcionalni zahtjevi:
+* Performanse - vrijeme odziva na upite unutar aplikacije
+* Dostupnost - Deploy aplikacije s updejtovima (CI/CD , Github Actions)
+* Enkripcija podataka -(HTTPS, SSL/TLS) 
+* Autentifikacija 
+* Autorizacija - Osigurati da korisnici imaju pristup samo podacima i funkcionalnostima za koje su ovlašteni.
+* Responzivni dizajn - Aplikacija treba biti optimizirana za različite veličine ekrana (desktop, tablet, mobitel).
+* Internacionalizacija - Pravilno rukovanje različitim formatima datuma, vremena i brojeva.
+* API kompatibilnost - Pravilna kompatibilnost api-a za dobivanje makronutrijenata, kalorija te ostalih bitnih stvari o svakoj namirnici
+* GDPR - Osigurati usklađenost s GDPR regulativama, uključujući pravo na zaborav i prenosivost podataka.
+* Zaštita osobnih podataka- Implementirati stroge kontrole pristupa osobnim podacima korisnika.
+* Centralizirani logging - Implementirati centralizirani sustav za prikupljanje i analizu logova.
+* Vrijeme učitavanja stranice - Početna stranica treba se učitati unutar 3 sekunde na prosječnoj mobilnoj vezi (3G).
+* Optimizacija resursa: Implementirati lazy loading za slike i druge teške resurse.
+* File Upload - Amazon S3
+
+
+
 DODAt nefunkcionalne zahtjeve i tehnologoijej.
 
 # Tehnologije u Backend

@@ -53,3 +53,9 @@ Admin aplikacije:
 * Moderacija sadržaja: Upravljanje sadržajem aplikacije, poput odobravanja ili odbijanja prijedloga za nove vježbe. 
 
 DODAt nefunkcionalne zahtjeve i tehnologoijej.
+
+# Tehnologije
+## Backend
+* JavaSpring 
+* Ebean ORM
+* 

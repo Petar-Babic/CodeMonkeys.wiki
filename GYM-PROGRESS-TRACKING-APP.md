@@ -67,6 +67,8 @@ Admin aplikacije:
 * Vrijeme učitavanja stranice - Početna stranica treba se učitati unutar 3 sekunde na prosječnoj mobilnoj vezi (3G).
 * Optimizacija resursa: Implementirati lazy loading za slike i druge teške resurse.
 * File Upload - Amazon S3
+* Slanje email-a
+* Potvrda tocnosti upisanog e-maila.
 
 
 

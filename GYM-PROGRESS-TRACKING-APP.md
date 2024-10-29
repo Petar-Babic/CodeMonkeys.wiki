@@ -56,7 +56,7 @@ Admin aplikacije:
 * Performanse - vrijeme odziva na upite unutar aplikacije
 * Dostupnost - Deploy aplikacije s updejtovima (CI/CD , Github Actions)
 * Enkripcija podataka -(HTTPS, SSL/TLS) 
-* Autentifikacija 
+* Autentifikacija (OAuth2.0)
 * Autorizacija - Osigurati da korisnici imaju pristup samo podacima i funkcionalnostima za koje su ovlašteni.
 * Responzivni dizajn - Aplikacija treba biti optimizirana za različite veličine ekrana (desktop, tablet, mobitel).
 * Internacionalizacija - Pravilno rukovanje različitim formatima datuma, vremena i brojeva.

@@ -94,6 +94,13 @@
 > opis prve teme:
 > > prezentirana je početna verzija aplikacije, kao i njena osnovna funkcionalnost
 ***
+### 11. sastanak
+* Datum: 12. siječnja 2024.
+* Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula, Luka Kordić
+* Teme sastanka: izmjena baze podataka
+> opis prve teme:
+> > započeta je izmjena baze podataka
+***
 # Tablica aktivnosti
 ## Matija Martinović
 | Komponenta | Opis rada | Uloženo sati |

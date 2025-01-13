@@ -99,7 +99,21 @@
 * Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula, Luka Kordić
 * Teme sastanka: izmjena baze podataka
 > opis prve teme:
-> > započeta je izmjena baze podataka
+> > baza podataka je izmjenjena
+***
+### 12. sastanak
+* Datum: 13. siječnja 2024.
+* Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula, Luka Kordić, Ema Adamec, Sonja Ćiković, Gabrijela Klepec
+* Teme sastanka: prezentacija alfa verzije aplikacije
+> opis prve teme:
+> > prezentirana je alfa verzija aplikacije
+***
+### 11. sastanak
+* Datum: 13. siječnja 2024.
+* Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula, Luka Kordić
+* Teme sastanka: poboljšanja API-ija
+> opis prve teme:
+> > pronađene su i identificirane glavne pogreške u API-ju i popravljene
 ***
 # Tablica aktivnosti
 ## Matija Martinović

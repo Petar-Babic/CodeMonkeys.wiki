@@ -1,6 +1,6 @@
 
 Opis promjene/dodatka | Autori | Datum
--- | -- | -- | --
+-- | -- | --
 Updated B. Prikaz aktivnosti grupe (markdown)| Petar Babić | Jan 14, 2024
 Updated B. Prikaz aktivnosti grupe (markdown)| Petar Babić | Jan 13, 2024
 Updated 4. Arhitektura i dizajn sustava (markdown)| Petar Babić | Jan 13, 2024

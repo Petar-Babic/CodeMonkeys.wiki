@@ -117,15 +117,19 @@
 ***
 # Tablica aktivnosti
 ## Matija Martinović
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Backend | dodavanje početnih funkcionalnosti servera putem Controllera i klase/entiteta User (dodavanje u bazu, pronalazak iz baze, posebni exception...) | 2 |
 | Backend | konfiguracija sigurnosti web aplikacije, dodavanje autentifikacije i autorizacije na razini korisnika | 4 |
 | Backend | dodavanje autentifikacije i autorizacije putem JWT-a | 6 |
 | Backend | postavljanje mogućnosti autentifikacije putem OAuth2-a  | 14 |
-
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 ## Petar Babić
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Ostalo | Namještanje i održavanje GitHub repozitorija | 4 |
@@ -134,9 +138,12 @@
 | Deployment | Postavljen backend na AWS EC2 instancu | 9 |
 | Deployment | Povezana EC2 instanca s domenom (putem nginx) i namješten SSL (pomoću certbot-a) | 2 |
 | Deployment | Namješteni github actions-i kako bi se backend automatski deployao na AWS server nakon pushanja na dev branch i korištenje GitHub sercets-a kako bi se sakrile bitne informacije (username i password od baze, secrect-i od Facebook-a i Google-a)| 3 |
-
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 ## Leonardo Cigula
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Tablica oblikovnih obrazaca | Izrada navedene kompomente te popravak navedene komponente nakon prve prezentacije; svi use caseovi popisani po tablicama  | 5 |
@@ -147,10 +154,15 @@
 | Workout i Nutrition | Napravio kontolere za workout i nutrition | 1 |
 | UserDataController | Implementirao sve komponente da bi se moglo upisivati podatke o korisniku u bazu te modele,servise te sve ostalo za taj dio | 10 |
 
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
+
 
 
 
 ## Luka Kordić
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Frontend | Implementacija početne stranice, uvjeta korištenja i politike privatnosti | 1 |
@@ -160,17 +172,25 @@
 | Deployment | Postavljanje frontend aplikacije na VPS (Virtual Private Server) [poveznica](https://gymprogress.lukakordic.me/) | 1 |
 | Frontend | Razvoj funkcionalnosti za kreiranje, uređivanje i primjenu postojećih (predefiniranih od strane administratora aplikacije) planova vježbanja | 13 |
 
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 
 ## Ema Adamec
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Frontend | Izrada stranice za praćenje prehrane | 6 |
 | Dokumentacija | Izrada sekvencijskih dijagrama | 1 |
 | Frontend | Implementacija dodavanja novih i uređivanja postojećih obroka | 3 |
 
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 ## Sonja Ćiković
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Frontend | Izrada stranice sa prikazom kategorija vježbi(exercises) | 3 |
@@ -178,14 +198,22 @@
 | Frontend | Implementacija pretrage i funkcionalnosti dodavanja novih vježbi | 3 |
 | Frontend | Dodavanje funkcionalnosti za pregled detalja o vježbama | 4 |
 
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 ## Gabrijela Klepec
+### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
 | Frontend | Postavljanje stranice profila i stranice za pokretanje treninga | 3 |
 | Frontend | Implementacija ciljeva (goals) na stranici profila i odgovarajućih grafova s chart.js | 6 |
 | Frontend | Postavljanje izgleda stranice za workout (prikaz treninga iz rutine i završenih prošlih treninga) | 7 |
 | Frontend | Izrada stranice workout-now | 1 |
+
+### 2. ciklus
+| Komponenta | Opis rada | Uloženo sati |
+| ---------- | --------- | ------------ |
 
 
 # Dijagram pregleda promjena

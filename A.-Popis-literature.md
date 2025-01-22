@@ -6,6 +6,8 @@
 1. CROZ predavanja 
 2. [Spring Boot Security - configuration and role based authorization](https://www.youtube.com/watch?v=9J-b6OlPy24)
 3. [Spring Boot Security - JWT authentication and authorization](https://www.youtube.com/watch?v=HYBRBkYtpeo)
+4. [Testing the Web Layer](https://spring.io/guides/gs/testing-web)
+5. [Java Unit Testing with JUnit - Tutorial](https://www.youtube.com/watch?v=vZm0lHciFsQ)
 
 
 ## Deployment

@@ -108,12 +108,19 @@
 > opis prve teme:
 > > prezentirana je alfa verzija aplikacije
 ***
-### 11. sastanak
+### 13. sastanak
 * Datum: 13. siječnja 2024.
 * Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula, Luka Kordić
 * Teme sastanka: poboljšanja API-ija
 > opis prve teme:
 > > pronađene su i identificirane glavne pogreške u API-ju i popravljene
+***
+### 14. sastanak
+* Datum: 20. siječnja 2024.
+* Prisustvovali: Matija Martinović, Petar Babić, Leonardo Cigula
+* Teme sastanka: zadnja laboratorijska vježba prije kolokviranja
+> opis prve teme:
+> > pronađene su i identificirane glavne pogreške u dijagramu stanja
 ***
 # Tablica aktivnosti
 ## Matija Martinović

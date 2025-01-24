@@ -220,6 +220,9 @@
 ### 2. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
+| Frontend | Ažurirana funkcionalnost za pregled detalja o vježbi(povijest) | 7 |
+| Frontend | Ažurirana funkcionalnost za dodavanje vježbi | 9 |
+| Dokumentacija | Izrada prezentacije | 2 |
 
 ## Gabrijela Klepec
 ### 1. ciklus

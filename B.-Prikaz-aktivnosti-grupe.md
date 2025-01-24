@@ -198,8 +198,6 @@
 ### 2. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
-| Frontend | Dodavanje funkcionalnosti na stranicu za praćenje prehrane | 18 |
-| Frontend | Povezivanje stranice za praćenje prehrane s backendom | 5 |
 
 ## Sonja Ćiković
 ### 1. ciklus

@@ -167,6 +167,11 @@
 ### 2. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
+| Refresh Token | Napravljen refresh token za apk | 5 |
+| Email Servis | Napravio simple mail servis | 2 |
+| Testovi | MyUnit testovi | 2 | 
+| Refaktoriranje baze | Refaktirao bazu za vlastite potrebe | 2 |
+| BACKEND | Java Spring Backend za nutrition, user data , food i meals etc | 40 |
 
 
 

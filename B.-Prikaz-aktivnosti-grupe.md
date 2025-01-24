@@ -123,6 +123,9 @@
 > > pronađene su i identificirane glavne pogreške u dijagramu stanja
 ***
 # Tablica aktivnosti
+
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/d1a02e1fc6b6026c58744ffd44dcd0c959d64592/Dokumentacija/Gantogram/Screenshot%202025-01-24%20at%2016.49.39.png)
+
 ## Matija Martinović
 ### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |

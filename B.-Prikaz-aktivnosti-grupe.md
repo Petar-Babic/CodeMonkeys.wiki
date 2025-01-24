@@ -219,9 +219,13 @@ pp# Dnevnik
 | Deployment    | Namješteni github actions-i kako bi se backend automatski deployao na AWS server nakon pushanja na dev branch i korištenje GitHub sercets-a kako bi se sakrile bitne informacije (username i password od baze, secrect-i od Facebook-a i Google-a) | 3            |
 
 ### 2. ciklus
-
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
+| Testovi | Smišljeni i napravljeni početni JUnit testovi | 8 |
+| Testovi | Smišljeni i napravljeni selenium testovi | 10 |
+| Dokumentacija | Dodavanje zadanih stavki na GitHub wiki | 5 |
+| Dijagrama | Izrada: gantogram, komponenata, razmještaja, razreda, stanja i aktivnosti | 10 |
+| Deployment | Održavanje backenda na AWSu | 2 |
 
 ## Leonardo Cigula
 
@@ -245,7 +249,7 @@ pp# Dnevnik
 | Email Servis        | Napravio simple mail servis                                    | 2            |
 | Testovi             | MyUnit testovi                                                 | 2            |
 | Refaktoriranje baze | Refaktirao bazu za vlastite potrebe                            | 2            |
-| BACKEND             | Java Spring Backend za nutrition, user data , food i meals etc | 40           |
+| BACKEND             | Java Spring Backend za nutrition, user data , food i meals etc | 30           |
 
 ## Luka Kordić
 

@@ -15,3 +15,7 @@
 2. [Auto Deploy Spring Boot Project Using GitHub Actions to AWS EC2](https://www.youtube.com/watch?v=1-CKqngg6GY)
 3. [How To Set Up Let's Encrypt with Nginx Server](https://www.digitalocean.com/community/tutorials/how-to-set-up-let-s-encrypt-with-nginx-server-blocks-on-ubuntu-16-04)
 4. [How to inject github secrets in application.properties file of Spring boot application?](https://stackoverflow.com/questions/72696762/how-to-inject-github-secrets-in-application-properties-file-of-spring-boot-appli)
+
+## Dokumentacija
+1. [Draw.io](https://www.drawio.com)
+2. [Eraser](app.eraser.io)

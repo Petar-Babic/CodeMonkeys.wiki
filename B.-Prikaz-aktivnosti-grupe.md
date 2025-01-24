@@ -1,5 +1,3 @@
-pp# Dnevnik
-
 ---
 
 ### 1. sastanak

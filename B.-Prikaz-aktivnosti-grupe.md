@@ -137,7 +137,11 @@
 ### 2. ciklus
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
-
+| Backend | funkcionalnosti dodavanja, ažuriranja, brisanja i svih pregleda entiteta workout plan, workout, planned exercise | 15 |
+| Backend | funkcionalnost dodavanja, ažuriranja, brisanja i svih pregleda workout session-a, performed exercise-a i svakog seta | 10 |
+| Backend | funkcionalnosti vezane za exercise i muscle group | 6 |
+| Backend | pregled i pokusaj implementacije AWS S3-a radi file uploada | 4 |
+| Baza podataka | refaktoriranje baze radi boljih povezanosti potrebnih entiteta | 3 |
 ## Petar Babić
 ### 1. ciklus
 | Komponenta | Opis rada | Uloženo sati |

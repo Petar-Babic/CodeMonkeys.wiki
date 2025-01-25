@@ -266,8 +266,9 @@
 
 ### 2. ciklus
 
-| Komponenta | Opis rada | Uloženo sati |
-| ---------- | --------- | ------------ |
+| Komponenta    | Opis rada                                                                              | Uloženo sati |
+| Baza podataka | Izrada novog relacijskog dijagrama                                                     |        2     |
+| Baza podataka | Izrada novog relacijskog dijagrama                                                     |        2     |
 
 ## Ema Adamec
 

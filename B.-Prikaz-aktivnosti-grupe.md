@@ -291,6 +291,8 @@
 
 | Komponenta | Opis rada | Uloženo sati |
 | ---------- | --------- | ------------ |
+| Frontend | Dodavanje funkcionalnosti na stranici za praćenje prehrane | 18 |
+| Frontend | Povazivanje stranice za praćenje prehrane s backendom | 4 |
 
 ## Sonja Ćiković
 

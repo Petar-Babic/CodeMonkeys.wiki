@@ -332,6 +332,14 @@
 | Frontend   | Prikaz odabranog treninga                                       | 6            |
 
 # Dijagram pregleda promjena
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/Commits%20over%20time.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/EmaAdamec's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/Petar-Babic's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/SonjaCikovic's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/kordicluka's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/leoCigula's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/matijaZaProgi's%20Commits.png?raw=true)
+![](https://github.com/Petar-Babic/CodeMonkeys/blob/devdoc/Dokumentacija/Aktivnost/mmmatija's%20Commits.png?raw=true)
 
 # Kjučni izazovi i rješenja
 

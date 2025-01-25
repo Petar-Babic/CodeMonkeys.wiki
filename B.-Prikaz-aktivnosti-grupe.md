@@ -270,7 +270,7 @@
 | ------------- | ---------------------------------------------------------------------------------------------------------| ------------ |
 | Baza podataka | Izrada novog relacijskog dijagrama                                                                            | 2 |
 | Backend       | Dodavanje upload slika, gif-va, ... funckionalnosti na AWS S3                                                 | 2 |
-| Frontend      | Izrada admin dijela-a za upravljanje vježbama, hranom, planovima treninga te mišićnim skupinama u aplikaciji  | 30 |         
+| Frontend      | Izrada admin dijela-a za upravljanje vježbama, hranom, planovima treninga te mišićnim skupinama u aplikaciji  | 25 |         
 | Backend       | Mjenajnje JWT payloada kod prijave trener-a, popravljanje CORS errora na backendu, dodavanje 4-5 endpointa    | 5 |                           
 | Postman       | Planiranje endpointa-a za backend | 3 |         
 | Frontend      | Dodavanje funkcionalnosti za trener-a, dodavanje opcije da se izabere trener te postane trener  | 10 |                            
